@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 04:36 (UTC+8)",
+  "updated_at": "2027-01-02 09:45 (UTC+8)",
   "market": {
     "vix": 17.69,
     "vixPrev": 16.82
@@ -74,7 +74,7 @@
       "price": 662.52,
       "prevClose": 669.63,
       "ma60": 679.02,
-      "ma200": 688.15,
+      "ma200": 688.14,
       "low52": 553.45,
       "high52": 761.53,
       "pe": 24.88,
@@ -14543,28 +14543,17 @@
     },
     {
       "id": "rss_A股动态_2",
-      "time": "Thu, 10 Dec 2026",
-      "source": "新浪财经",
+      "time": "Thu, 17 Dec 2026",
+      "source": "Jiemian.com",
       "category": "A股动态",
       "sentiment": "中性",
-      "title": "A股热点快速轮动，投资者不宜盲目追逐热点 - 新浪财经",
-      "summary": "A股热点快速轮动，投资者不宜盲目追逐热点&nbsp;&nbsp;新浪财经",
+      "title": "ETF收盘解读 | 窄幅震荡、热点轮动 - Jiemian.com",
+      "summary": "ETF收盘解读 | 窄幅震荡、热点轮动&nbsp;&nbsp;Jiemian.com",
       "tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yNUw5NFFVaFV6WXVON2N3RmFjOVFrcldhZ1VLSVQzcWUtcFdGMFNlZ3M3RFl1U3V6amRNUUNFcWF2Mm1CT1RMT0VianMxN0cwc3d1UFJwT3R3N19zbUxtbDU0aGlKRDZmVUJpWXlB?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1nRTdYZzQtT2IzOVY0Z2lrRjVpRnhrcGxDWkg3VVJvam1aRlVLcjdicTZqTEoxS1E1MFcza2RkdmRkUEFGUTYwTm83THNWc3FJalE4dkFNcWg?oc=5"
     },
     {
       "id": "rss_美股宏观_0",
-      "time": "Fri, 01 Jan 2027",
-      "source": "搜狐网",
-      "category": "美股宏观",
-      "sentiment": "风险",
-      "title": "美股全线暴跌！纳指重挫5％，英伟达狂泻14％，闪迪跌超16％，发生了什么？ - 搜狐网",
-      "summary": "美股全线暴跌！纳指重挫5％，英伟达狂泻14％，闪迪跌超16％，发生了什么？&nbsp;&nbsp;搜狐网",
-      "tickers": [],
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBucXh3RDB3S1NhY3E2cTZGMVBpMl9xb3ZUMU44NGI2cHozaVVtT0Z3WlhrTE1yeTlUdHVhWngxVlZmbGNoQ3ZUWEQ1WF9JRklkUHhj?oc=5"
-    },
-    {
-      "id": "rss_美股宏观_1",
       "time": "Thu, 31 Dec 2026",
       "source": "财联社电报",
       "category": "美股宏观",
@@ -14573,6 +14562,17 @@
       "summary": "美股收盘：英伟达升近12%带动科技股狂飙 纳指涨超4%领跑三大指数&nbsp;&nbsp;财联社电报",
       "tickers": [],
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBqWGo2a0lULVdFQ25FWEJfNE9Bdlc3T25JVWxBMWdSQlVoY2xIam8tWFFiZ05HYTRMdzgtV2JrS1hGWE9pekE?oc=5"
+    },
+    {
+      "id": "rss_美股宏观_1",
+      "time": "Fri, 01 Jan 2027",
+      "source": "搜狐网",
+      "category": "美股宏观",
+      "sentiment": "风险",
+      "title": "美股全线暴跌！纳指重挫5％，英伟达狂泻14％，闪迪跌超16％，发生了什么？ - 搜狐网",
+      "summary": "美股全线暴跌！纳指重挫5％，英伟达狂泻14％，闪迪跌超16％，发生了什么？&nbsp;&nbsp;搜狐网",
+      "tickers": [],
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBucXh3RDB3S1NhY3E2cTZGMVBpMl9xb3ZUMU44NGI2cHozaVVtT0Z3WlhrTE1yeTlUdHVhWngxVlZmbGNoQ3ZUWEQ1WF9JRklkUHhj?oc=5"
     },
     {
       "id": "rss_美股宏观_2",
